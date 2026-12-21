@@ -10,10 +10,8 @@ description: >-
   serving the growing Muslim community in North York, Toronto.
 
 # Web address settings.
-# The site currently lives at https://rootsofchangecc.github.io/website/
-# If you later connect your own domain (e.g. roccc.ca), change baseurl to ""
-url: "https://rootsofchangecc.github.io"
-baseurl: "/website"
+url: "https://www.roccc.ca"
+baseurl: ""
 
 # Contact details (used in the footer, Contact and Donate pages)
 email: info@roccc.ca
