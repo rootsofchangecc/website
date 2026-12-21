@@ -1,0 +1,16 @@
+{% assign e = include.event %}
+{% assign cover = e.image %}
+{% unless cover %}
+  {% comment %} No image set: use the first photo of the event's album, if any {% endcomment %}
+  {% assign album_path = "/assets/albums/" | append: e.album | append: "/" %}
+  {% for file in site.static_files %}{% if e.album and file.path contains album_path %}{% assign cover = file.path %}{% break %}{% endif %}{% endfor %}
+{% endunless %}
+<a class="card" href="{{ e.url | relative_url }}">
+  {% if cover %}<img src="{{ cover | relative_url }}" alt="" loading="lazy">{% endif %}
+  <div class="card-body">
+    {% if e.year %}<p class="card-date">{{ e.year }}</p>{% endif %}
+    <h3>{{ e.title }}</h3>
+    {% if e.summary %}<p>{{ e.summary }}</p>{% endif %}
+    <span class="card-more">View event &rarr;</span>
+  </div>
+</a>

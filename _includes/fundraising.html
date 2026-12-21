@@ -1,0 +1,15 @@
+{% if site.fundraising.show %}
+{% assign f = site.fundraising %}
+{% assign pct = f.raised | times: 100 | divided_by: f.goal %}
+{% if pct > 100 %}{% assign pct = 100 %}{% endif %}
+{% capture raised %}{% assign th = f.raised | divided_by: 1000 %}{% if th > 0 %}{{ th }},{{ f.raised | modulo: 1000 | prepend: "00" | slice: -3, 3 }}{% else %}{{ f.raised }}{% endif %}{% endcapture %}
+{% capture goal %}{% assign th = f.goal | divided_by: 1000 %}{% if th > 0 %}{{ th }},{{ f.goal | modulo: 1000 | prepend: "00" | slice: -3, 3 }}{% else %}{{ f.goal }}{% endif %}{% endcapture %}
+<div class="fundraiser">
+  <p class="fundraiser-label">{{ f.label }}</p>
+  <p class="fundraiser-amount"><strong>${{ raised | strip }}</strong> raised of ${{ goal | strip }}</p>
+  <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{ pct }}" aria-label="{{ pct }}% of goal raised">
+    <span style="width: {{ pct }}%"></span>
+  </div>
+  <p class="fundraiser-note">{{ pct }}% of our goal · Updated {{ f.updated }} · الحمد لله</p>
+</div>
+{% endif %}

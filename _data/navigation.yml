@@ -1,0 +1,32 @@
+# The menu at the top of every page.
+# A link with "children" becomes a drop-down.
+# "url" is the page's address on the site (it matches the "permalink" at the top of each page file).
+
+- title: Home
+  url: /
+
+- title: About
+  children:
+    - title: Introduction
+      url: /introduction/
+    - title: Our Plan
+      url: /our-plan/
+    - title: Our Team
+      url: /our-team/
+
+- title: Events
+  children:
+    - title: Upcoming
+      url: /upcoming/
+    - title: Past Events
+      url: /past-events/
+
+- title: News
+  url: /news/
+
+- title: Contact
+  url: /contact/
+
+- title: Donate
+  url: /donate/
+  button: true

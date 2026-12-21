@@ -1,0 +1,16 @@
+{% comment %}
+  Shows every photo in the folder assets/albums/<name>/
+  Use it in a page like this (with the curly-brace tag):  include album.html name="refugee-assistance-2022"
+  Nothing is shown if the folder is empty or doesn't exist yet.
+  Photos in sub-folders are not included (each sub-folder is its own album).
+{% endcomment %}
+{% assign album_path = "/assets/albums/" | append: include.name | append: "/" %}
+{% assign album_count = 0 %}
+{% capture album_items %}{% for file in site.static_files %}{% if file.path contains album_path %}{% assign rest = file.path | remove_first: album_path %}{% unless rest contains "/" %}{% assign ext = file.extname | downcase %}{% if ext == ".jpg" or ext == ".jpeg" or ext == ".png" or ext == ".webp" or ext == ".gif" %}{% assign album_count = album_count | plus: 1 %}
+<a class="album-item" href="{{ file.path | relative_url }}" data-lightbox="{{ include.name }}"><img src="{{ file.path | relative_url }}" alt="{{ include.title | default: page.title }} — photo {{ album_count }}" loading="lazy"></a>{% endif %}{% endunless %}{% endif %}{% endfor %}{% endcapture %}
+{% if album_count > 0 %}
+<div class="album-block">{% if include.title %}<h3 class="album-title">{{ include.title }}</h3>{% endif %}
+<div class="album">{{ album_items }}</div>
+<p class="album-count">{{ album_count }} photo{% if album_count > 1 %}s{% endif %} · click a photo to enlarge</p>
+</div>
+{% endif %}

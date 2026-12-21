@@ -1,0 +1,94 @@
+# Team members shown on the Our Team page, in this order.
+# To add someone: copy one block (from "- name:" down to "fun_fact:"),
+# paste it at the end, and change the details. Put their photo in assets/img/team/
+# "photo_position" moves the crop of the round photo (e.g. "center 30%", "40% 20%").
+
+- name: "Rania Elfarouki"
+  role: "Organisation Director"
+  photo: "team/rania-elfarouki.jpg"
+  photo_position: "center 30%"
+  education:
+    - "Bachelor of Arts in Mass Communications from the American University in Cairo"
+    - "Ijaza in Al Quran reading Hafs"
+    - "Ijaza in Al Jazareya"
+    - "Licensed trainer and head of training of Nuraniyah in Canada by Al Furqan Group KSA"
+  experience:
+    - "Teaching Quran reading & Phonetics of Arabic to adults & youth since 2009"
+    - "Organized workshops for training teachers of Quran in Canada since 2015"
+  verses:
+    - text: "إِنَّ ٱلَّذِينَ قَالُواْ رَبُّنَا ٱللَّهُ ثُمَّ ٱسۡتَقَٰمُواْ تَتَنَزَّلُ عَلَيۡهِمُ ٱلۡمَلَـٰٓئِكَةُ أَلَّا تَخَافُواْ وَلَا تَحۡزَنُواْ وَأَبۡشِرُواْ بِٱلۡجَنَّةِ ٱلَّتِي كُنتُمۡ تُوعَدُونَ"
+      ref: "سورة فصلت ٣٠"
+      ref_en: "Surat Fussilat 41:30"
+  fun_fact: "I love every type of chocolate except Oreo!"
+
+- name: "Alya Galal"
+  role: ""
+  photo: "team/alya-galal.jpg"
+  photo_position: "center 25%"
+  education:
+    - "Bachelor of Computer Science and Information Systems from Ain Shams University in Cairo"
+    - "Licensed educator of Nuraniyah & Jazariyah"
+  experience:
+    - "Teaching Quran to kids since 2002"
+    - "Teaching Quran to adults since 2017"
+  verses:
+    - text: "ثُمَّ أَوۡرَثۡنَا ٱلۡكِتَٰبَ ٱلَّذِينَ ٱصۡطَفَيۡنَا مِنۡ عِبَادِنَاۖ فَمِنۡهُمۡ ظَالِمٞ لِّنَفۡسِهِۦ وَمِنۡهُم مُّقۡتَصِدٞ وَمِنۡهُمۡ سَابِقُۢ بِٱلۡخَيۡرَٰتِ بِإِذۡنِ ٱللَّهِۚ ذَٰلِكَ هُوَ ٱلۡفَضۡلُ ٱلۡكَبِيرُ"
+      ref: "سورة فاطر ٣٢"
+      ref_en: "Surat Fatir 35:32"
+  fun_fact: "One struggle I've had that has made me who I am is not being able to pronounce Arabic letters correctly."
+
+- name: "Ghada El Shafei"
+  role: ""
+  photo: "team/ghada-el-shafei.jpg"
+  photo_position: "38% 30%"
+  education:
+    - "Bachelor of Tourism and Hotel Management from Helwan University in Cairo"
+    - "Bachelor of Arts and Science from University of Toronto"
+    - "Ijaza in Jazariyah"
+    - "Certified Nuraniyah teacher by Alfurqan Group KSA"
+  experience:
+    - "Teaching Quran & Nuraniyah for adults & children since 2015"
+  verses:
+    - text: "قُلۡ يَٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُواْ عَلَىٰٓ أَنفُسِهِمۡ لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ"
+      ref: "سورة الزمر ٥٣"
+      ref_en: "Surat Az-Zumar 39:53"
+  fun_fact: "I am passionate about anything related to Arabic, especially the grammar part."
+
+- name: "Heba Elshamy"
+  role: ""
+  photo: "team/heba-elshamy.jpg"
+  photo_position: "center 30%"
+  education:
+    - "Bachelor of Arts, French Language and Literature, University of Alexandria"
+    - "Bachelor of Education, University of Ottawa"
+    - "Special Education Specialist"
+    - "French as a Second Language Specialist"
+  experience:
+    - "Teaching Arabic in an Islamic Sunday School since 2012"
+    - "Teaching French in a Canadian Public Board since 2015"
+    - "Teaching French in an Islamic School since 2015"
+  verses:
+    - text: "ٱللَّهُ نُورُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ مَثَلُ نُورِهِۦ كَمِشۡكَوٰةٖ فِيهَا مِصۡبَاحٌۖ ٱلۡمِصۡبَاحُ فِي زُجَاجَةٍۖ ٱلزُّجَاجَةُ كَأَنَّهَا كَوۡكَبٞ دُرِّيّٞ يُوقَدُ مِن شَجَرَةٖ مُّبَٰرَكَةٖ زَيۡتُونَةٖ لَّا شَرۡقِيَّةٖ وَلَا غَرۡبِيَّةٖ يَكَادُ زَيۡتُهَا يُضِيٓءُ وَلَوۡ لَمۡ تَمۡسَسۡهُ نَارٞۚ نُّورٌ عَلَىٰ نُورٖۚ يَهۡدِي ٱللَّهُ لِنُورِهِۦ مَن يَشَآءُۚ وَيَضۡرِبُ ٱللَّهُ ٱلۡأَمۡثَٰلَ لِلنَّاسِۗ وَٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٞ"
+      ref: "سورة النور ٣٥"
+      ref_en: "Surat An-Nur 24:35"
+  fun_fact: "I love SpongeBob SquarePants."
+
+- name: "Nelly Zafer"
+  role: ""
+  photo: "team/nelly-zafer.jpg"
+  photo_position: "center 25%"
+  education:
+    - "Bachelor of Arts, English Literature, Cairo University"
+    - "Certified Nuraniyah teacher by Alfurqan Group KSA"
+  experience:
+    - "Teaching Nuraniyah and Quran for children aged 4–6 years since 2018"
+    - "Assistant & organizing events at ROCCC since 2014"
+  verses:
+    - text: "قُلۡ هَلۡ نُنَبِّئُكُم بِٱلۡأَخۡسَرِينَ أَعۡمَٰلًا ﴿١٠٣﴾ ٱلَّذِينَ ضَلَّ سَعۡيُهُمۡ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَهُمۡ يَحۡسَبُونَ أَنَّهُمۡ يُحۡسِنُونَ صُنۡعًا"
+      ref: "سورة الكهف ١٠٣–١٠٤"
+      ref_en: "Surat Al-Kahf 18:103–104"
+    - text: "وَٱصۡبِرۡ لِحُكۡمِ رَبِّكَ فَإِنَّكَ بِأَعۡيُنِنَاۖ وَسَبِّحۡ بِحَمۡدِ رَبِّكَ حِينَ تَقُومُ"
+      ref: "سورة الطور ٤٨"
+      ref_en: "Surat At-Tur 52:48"
+  fun_fact: "We never learn until we grow up and do not need it."
+

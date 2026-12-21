@@ -1,65 +1,37 @@
-{% assign date_format = site.date_format | default: "%B %-d, %Y" %}
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/img/logo.png' | relative_url }}" alt="{{ site.title }}" width="900" height="197">
+    </a>
 
-{% if page.cover-img %}
-  <div id="header-big-imgs" data-num-img={% if page.cover-img.first %}{{ page.cover-img.size }}{% else %}1{% endif %}
-    {% for bigimg in page.cover-img %}
-    {% assign imgnum = forloop.index %}
-    {% for imginfo in bigimg %}
-    {% if imginfo[0] %}
-      data-img-src-{{ imgnum }}="{{ imginfo[0] | absolute_url }}"
-      data-img-desc-{{ imgnum }}="{{ imginfo[1] }}"
-    {% else %}
-      data-img-src-{{ imgnum }}="{{ imginfo | absolute_url }}"
-    {% endif %}
-    {% endfor %}
-    {% endfor %}
-  ></div>
-{% endif %}
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+    <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span></span></label>
 
-<header class="header-section {% if page.cover-img %}has-img{% endif %}">
-<div class="intro-header {% if page.cover-img %} big-img {% endif %}">
-  {% if page.cover-img or page.title %}
-  <div class="container-md">
-    <div class="row">
-      <div class="col-xl-8 offset-xl-2 col-lg-10 offset-lg-1">
-        <div class="{{ include.type }}-heading">
-          <h1>{% if page.title %}{{ page.title | strip_html }}{% else %}<br/>{% endif %}</h1>
-          {% if page.subtitle %}
-            {% if include.type == "page" %}
-              <hr class="small">
-              <span class="{{ include.type }}-subheading">{{ page.subtitle | strip_html }}</span>
-            {% else %}
-              <h2 class="{{ include.type }}-subheading">{{ page.subtitle | strip_html }}</h2>
-            {% endif %}
+    <nav class="site-nav" aria-label="Main menu">
+      <ul>
+        {% for item in site.data.navigation %}
+          {% if item.children %}
+            {% assign active = false %}
+            {% for child in item.children %}{% if page.url == child.url %}{% assign active = true %}{% endif %}{% if child.url == "/past-events/" and page.collection == "events" %}{% assign active = true %}{% endif %}{% endfor %}
+            <li class="has-menu{% if active %} active{% endif %}">
+              <button type="button" class="menu-button">{{ item.title }}</button>
+              <ul class="submenu">
+                {% for child in item.children %}
+                  <li><a href="{{ child.url | relative_url }}"{% if page.url == child.url %} aria-current="page"{% endif %}>{{ child.title }}</a></li>
+                {% endfor %}
+              </ul>
+            </li>
+          {% else %}
+            {% assign active = false %}
+            {% if page.url == item.url %}{% assign active = true %}{% endif %}
+            {% if item.url == "/news/" and page.url contains "/news/" %}{% assign active = true %}{% endif %}
+            <li{% if active %} class="active"{% endif %}>
+              <a href="{{ item.url | relative_url }}"{% if item.button %} class="btn btn-gold"{% endif %}>{{ item.title }}</a>
+            </li>
           {% endif %}
-          
-          {% if include.type == "post" %} 
-            {% if page.author %}
-              By <strong>{{ page.author | strip_html }}</strong><br>
-            {% endif%}
-            <span class="post-meta">Posted on {{ page.date | date: date_format }}</span>
-            {% if page.last-updated %}
-              <span class="post-meta">
-                <span class="d-none d-md-inline middot">&middot;</span>
-                Last updated {{ page.last-updated | date: date_format }}
-              </span>
-            {% endif %}
-            {% if page.readtime %}
-              {% include readtime.html %}
-            {% endif %}
-          {% endif %}
-        </div>
-      </div>
-    </div>
+        {% endfor %}
+      </ul>
+    </nav>
   </div>
-  {% endif %}
-  {% if page.cover-img %}<span class='img-desc'></span>{% endif %}
-</div>
-
-{% if page.header-extra %}
-  {% for file in page.header-extra %}
-    {% include {{ file }} %}
-  {% endfor %}
-{% endif %}
-
 </header>

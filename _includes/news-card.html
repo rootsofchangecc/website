@@ -1,0 +1,11 @@
+<a class="card" href="{{ include.post.url | relative_url }}">
+  {% if include.post.image %}
+    <img src="{{ include.post.image | relative_url }}" alt="" loading="lazy">
+  {% endif %}
+  <div class="card-body">
+    <p class="card-date">{{ include.post.date | date: "%B %Y" }}</p>
+    <h3>{{ include.post.title }}</h3>
+    <p>{{ include.post.excerpt | strip_html | truncatewords: 28 }}</p>
+    <span class="card-more">Read more &rarr;</span>
+  </div>
+</a>

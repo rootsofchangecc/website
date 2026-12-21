@@ -1,0 +1,12 @@
+---
+layout: page
+title: News
+subtitle: Updates from Roots of Change Community Centre
+permalink: /news/
+wide: true
+---
+<div class="card-grid">
+  {% for post in site.posts %}
+    {% include news-card.html post=post %}
+  {% endfor %}
+</div>

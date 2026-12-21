@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{% comment %}
+  Layout for each past event (files in the _events folder).
+  Photos placed in assets/albums/<album>/ appear automatically at the bottom.
+{% endcomment %}
+<section class="page-banner">
+  <div class="container">
+    <p class="eyebrow">Past event{% if page.year %} · {{ page.year }}{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.summary %}<p class="lead">{{ page.summary }}</p>{% endif %}
+  </div>
+</section>
+
+<article class="container content">
+  {% if page.image and page.show_image != false %}
+    <img class="post-image" src="{{ page.image | relative_url }}" alt="{{ page.title }}">
+  {% endif %}
+
+  {{ content }}
+
+  {% if page.album %}
+    {% include album.html name=page.album title="Photo album" %}
+  {% endif %}
+
+  <p class="back-link"><a href="{{ '/past-events/' | relative_url }}">&larr; All past events</a></p>
+</article>

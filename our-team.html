@@ -1,0 +1,43 @@
+---
+layout: page
+title: Our Team
+section: About us
+subtitle: This is a community-backed project, with over 50 volunteers taking part in our fundraisers so far.
+permalink: /our-team/
+wide: true
+---
+{% comment %}
+  The team members are listed in _data/team.yml — edit that file to change them.
+{% endcomment %}
+<div class="team">
+  {% for member in site.data.team %}
+  <article class="member">
+    <div class="member-head">
+      <img src="{{ '/assets/img/' | append: member.photo | relative_url }}" alt="{{ member.name }}" style="object-position: {{ member.photo_position | default: 'center' }}">
+      <div>
+        <h2>{{ member.name }}</h2>
+        {% if member.role != "" %}<p class="member-role">{{ member.role }}</p>{% endif %}
+      </div>
+    </div>
+
+    <div class="member-body">
+      <h3>Education</h3>
+      <ul>{% for item in member.education %}<li>{{ item }}</li>{% endfor %}</ul>
+
+      <h3>Experience</h3>
+      <ul>{% for item in member.experience %}<li>{{ item }}</li>{% endfor %}</ul>
+
+      <h3>Favourite Qur'an verse{% if member.verses.size > 1 %}s{% endif %}</h3>
+      {% for verse in member.verses %}
+      <blockquote class="verse" lang="ar" dir="rtl">
+        <p>{{ verse.text }}</p>
+        <cite>{{ verse.ref }}</cite>
+      </blockquote>
+      {% endfor %}
+
+      <h3>Fun fact</h3>
+      <p>{{ member.fun_fact }}</p>
+    </div>
+  </article>
+  {% endfor %}
+</div>
