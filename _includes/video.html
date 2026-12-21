@@ -1,0 +1,24 @@
+{% comment %}
+  Embeds a Vimeo or YouTube video from its normal link, e.g.
+  https://vimeo.com/131502379  or  https://www.youtube.com/watch?v=XXXX  or  https://youtu.be/XXXX
+  On event pages, just add a line "video: <link>" at the top of the event file.
+{% endcomment %}
+{% assign v = include.url | strip %}
+{% assign embed = "" %}
+{% if v contains "vimeo.com/" %}
+  {% assign vid = v | split: "?" | first | split: "/" | last %}
+  {% assign embed = "https://player.vimeo.com/video/" | append: vid | append: "?dnt=1" %}
+{% elsif v contains "youtu.be/" %}
+  {% assign vid = v | split: "youtu.be/" | last | split: "?" | first %}
+  {% assign embed = "https://www.youtube-nocookie.com/embed/" | append: vid %}
+{% elsif v contains "watch?v=" %}
+  {% assign vid = v | split: "watch?v=" | last | split: "&" | first %}
+  {% assign embed = "https://www.youtube-nocookie.com/embed/" | append: vid %}
+{% endif %}
+{% if embed != "" %}
+<div class="video-block">
+<h2>Video</h2>
+<div class="video"><iframe src="{{ embed }}" title="{{ include.title | default: 'Video' }}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="small muted"><a href="{{ v }}">Watch on {% if v contains "vimeo" %}Vimeo{% else %}YouTube{% endif %}</a></p>
+</div>
+{% endif %}

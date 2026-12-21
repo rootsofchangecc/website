@@ -20,6 +20,10 @@ layout: default
 
   {{ content }}
 
+  {% if page.video %}
+    {% include video.html url=page.video title=page.title %}
+  {% endif %}
+
   {% if page.album %}
     {% include album.html name=page.album title="Photo album" %}
   {% endif %}

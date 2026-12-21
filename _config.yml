@@ -38,7 +38,7 @@ social:
 donate:
   paypal_url: "https://www.paypal.com/donate/?hosted_button_id=YM6ABUGXK6S3U"
   etransfer_email: donate@roccc.ca
-  etransfer_password: roccc2022
+  etransfer_password: roccc
   cheque_payable_to: Roots of Change Community Centre
 
 # Fundraising progress bar (shown on Home, Our Plan and Donate)
