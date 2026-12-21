@@ -25,6 +25,10 @@ emails:
   - label: Director
     address: director@roccc.ca
 
+# Contact page form (Google Forms).
+contact_form_url: "https://docs.google.com/forms/d/e/1FAIpQLSfHBZD_-9VcuYanyr_rubjiHvRaK-YpduQZixwxXY9yYTfpvg/viewform?usp=publish-editor"
+contact_form_height: 1150   # make bigger if the form gets cut off at the bottom
+
 social:
   facebook: https://www.facebook.com/RootsofChangeCommunityCentre
   instagram: https://www.instagram.com/roccccanada
@@ -32,7 +36,7 @@ social:
 
 # Donation details (shown on the Donate page)
 donate:
-  paypal_url: ""            # paste your PayPal donation link here, e.g. https://www.paypal.com/donate/?hosted_button_id=XXXX
+  paypal_url: "https://www.paypal.com/donate/?hosted_button_id=YM6ABUGXK6S3U"
   etransfer_email: donate@roccc.ca
   etransfer_password: roccc2022
   cheque_payable_to: Roots of Change Community Centre

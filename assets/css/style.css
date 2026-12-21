@@ -339,3 +339,11 @@ ul.plain li { margin-bottom: 1rem; }
 .lb-count { position: absolute; bottom: 1rem; left: 0; right: 0; text-align: center; color: #cfdcda; margin: 0; }
 
 .arabic-line { font-size: 1.5rem; text-align: center; color: var(--teal-dark); }
+
+/* ---------- Contact page with Google Form ---------- */
+.contact-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 3rem; align-items: start; }
+.contact-layout h2 { margin-top: 0; }
+.contact-side h2 { font-size: 1.35rem; }
+.contact-side h2 + ul, .contact-side h2 + p { margin-bottom: 2rem; }
+.google-form { width: 100%; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; display: block; }
+@media (max-width: 860px) { .contact-layout { grid-template-columns: 1fr; gap: 2rem; } }
