@@ -23,7 +23,6 @@ permalink: /donate/
   <div class="option">
     <h2>Interac e-Transfer</h2>
     <p>Send to <a href="mailto:{{ site.donate.etransfer_email }}">{{ site.donate.etransfer_email }}</a><br>
-    Password: <strong>{{ site.donate.etransfer_password }}</strong></p>
   </div>
   <div class="option">
     <h2>Cheque</h2>
