@@ -35,17 +35,16 @@ social:
 # Donation details (shown on the Donate page)
 donate:
   paypal_url: "https://www.paypal.com/donate/?hosted_button_id=YM6ABUGXK6S3U"
-  etransfer_email: donate@roccc.ca
-  etransfer_password: roccc
+  etransfer_email: pay@roccc.ca
   cheque_payable_to: Roots of Change Community Centre
 
 # Fundraising progress bar (shown on Home, Our Plan and Donate)
 fundraising:
   show: true
-  goal: 50000
+  goal: 75000
   raised: 44046
   label: Short-term goal — renting a space in North York
-  updated: February 2022
+  updated: December 2026
 
 # ------------------------------------------------------------------
 #  Technical settings — you normally don't need to touch these
