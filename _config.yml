@@ -12,6 +12,7 @@ description: >-
 # Web address settings.
 url: "https://www.roccc.ca"
 baseurl: ""
+google_tag_manager: "GTM-KSLH3Q67"
 
 # Contact details (used in the footer, Contact and Donate pages)
 email: info@roccc.ca
